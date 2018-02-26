@@ -50,4 +50,4 @@ $ rm -rf .git/
 $ git init
 ```
 
-you're all set to start developing!
+you're all set to start developing! have a look at [Adding a Component](https://github.com/alliance-pcsg/primo-plugin-devenv/wiki/Adding-a-Component) for instructions on adding some functionality to the plugin.
