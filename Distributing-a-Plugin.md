@@ -1,0 +1,1 @@
+you'll want to edit `package.json` with some information specific to your package if you'd like to publish it to `npm`. consider adding tags like `primo-explore` so that your package is easily discoverable by other primo users.
