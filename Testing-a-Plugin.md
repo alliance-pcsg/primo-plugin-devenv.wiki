@@ -11,7 +11,7 @@ app.component('prmIconAfter', {
 ```
 open a browser, and start up the dev environment so we can see our changes:
 ```sh
-$ yarn run # or npm start, or gulp
+$ yarn start # or npm start, or gulp
 ```
 now we should see "hello Cool Biz!!!!" popping up where icons are loaded. webpack will create the files `coolBiz.js` and `coolBiz.min.js` in the `dist/` directory, which are the bundled and minified versions of our new plugin.
 
